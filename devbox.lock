@@ -401,51 +401,41 @@
         }
       }
     },
-    "vals@0.42.6": {
-      "last_modified": "2025-12-31T03:27:36Z",
-      "resolved": "github:NixOS/nixpkgs/f665af0cdb70ed27e1bd8f9fdfecaf451260fc55#vals",
+    "vals@0.52.0": {
+      "last_modified": "2026-12-03T14:10:04Z",
+      "resolved": "github:NixOS/nixpkgs/9166c1c574e359658c018c4a8a852ded7e553a18#vals",
       "source": "devbox-search",
-      "version": "0.42.6",
+      "version": "0.52.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/b7wxjafb4il13b9lr0nd8k9lda5miy9g-vals-0.42.6",
+              "path": "/nix/store/s1icas35lvfs4wschq3qh52wdrhfjvzw-vals-0.52.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/b7wxjafb4il13b9lr0nd8k9lda5miy9g-vals-0.42.6"
+          "store_path": "/nix/store/s1icas35lvfs4wschq3qh52wdrhfjvzw-vals-0.52.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/byp1xkjbmrclcs9gh5244y3vraj9s9lg-vals-0.42.6",
+              "path": "/nix/store/kvpr5r4gqh6v928lw7bc4a7sbfix33d1-vals-0.52.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/byp1xkjbmrclcs9gh5244y3vraj9s9lg-vals-0.42.6"
-        },
-        "x86_64-darwin": {
-          "outputs": [
-            {
-              "name": "out",
-              "path": "/nix/store/b3iqdxczbgps4lpshffkmk1g7braymyy-vals-0.42.6",
-              "default": true
-            }
-          ],
-          "store_path": "/nix/store/b3iqdxczbgps4lpshffkmk1g7braymyy-vals-0.42.6"
+          "store_path": "/nix/store/kvpr5r4gqh6v928lw7bc4a7sbfix33d1-vals-0.52.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ralcwln869c2v7sr5ldw64dh30nixilv-vals-0.42.6",
+              "path": "/nix/store/rdrrmb29121vcji4rdzn87xzmvbjsrnj-vals-0.52.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ralcwln869c2v7sr5ldw64dh30nixilv-vals-0.42.6"
+          "store_path": "/nix/store/rdrrmb29121vcji4rdzn87xzmvbjsrnj-vals-0.52.0"
         }
       }
     }
